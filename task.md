@@ -1,0 +1,22 @@
+# Task: CyberScan Website Scanner
+
+- [x] Project Initialization <!-- id: 0 -->
+    - [x] Initialize Vite project with React and CSS <!-- id: 1 -->
+    - [x] Set up basic folder structure <!-- id: 2 -->
+- [/] Core Design System <!-- id: 3 -->
+    - [ ] Create [index.css](file:///c:/cyber/src/index.css) with premium dark theme and variables <!-- id: 4 -->
+    - [ ] Implement glassmorphism components <!-- id: 5 -->
+- [x] Scanner Logic Implementation <!-- id: 6 -->
+    - [x] Develop URL analysis heuristics <!-- id: 7 -->
+    - [x] Develop Email ID analysis (spam, leakage, reputation) <!-- id: 16 -->
+    - [x] Develop File & Image analysis (metadata, signature check) <!-- id: 18 -->
+    - [x] Implement AI Reasoner (generates explanations for threats) <!-- id: 17 -->
+    - [x] Implement simulated "Deep Scan" multi-step process <!-- id: 8 -->
+- [x] Frontend Development <!-- id: 9 -->
+    - [x] Search/Input Header (supporting URL, Email, File) <!-- id: 10 -->
+    - [x] File Upload/Drag-and-Drop component <!-- id: 19 -->
+    - [x] Scanning Progress UI <!-- id: 11 -->
+    - [x] Results Dashboard with warning symbols <!-- id: 12 -->
+- [x] Verification & Polish <!-- id: 13 -->
+    - [x] Test with various URLs (safe vs suspicious) <!-- id: 14 -->
+    - [x] Add micro-animations and final styling touches <!-- id: 15 -->
